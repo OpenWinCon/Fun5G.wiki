@@ -1,5 +1,3 @@
-# BATMAN based Mesh and P2P
-
 ##Introduce
 이 부분은 batman-adv 설치 guide 및 TOX 설치 guide를 포함하고 있으며, batmand-adv로 구성된 mesh network를 visualization 할 수 있는 GOTHAM 프로젝트에 대한 부분입니다.
 
